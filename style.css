@@ -1,0 +1,482 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: #e9dfdf;
+    padding: 1rem 0px ;
+    position: relative;
+     position: sticky;
+     top: 0;
+     z-index: 999;
+}
+nav ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 25px;
+    width: 120%
+}
+li{
+   list-style: none;
+}
+.row{
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ justify-content: space-between;
+ position: sticky;
+ top: 10px;
+}
+.w-80{
+    width: 80%;
+    margin: auto;
+}
+a{
+    text-decoration: none;
+    color: #3F1919;
+    font-size: 1rem;
+    font-family: "Geom", sans-serif;
+}
+.login{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+
+}
+header button{
+    background-color:#96BB7C;
+    color: white;
+    font-family: "Geom", sans-serif;
+    padding: 10px 22px;
+    border-radius: 10px;
+}  
+.section{
+    display: flex;
+    gap: 150px;
+    position: relative;
+}
+
+.colum{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    position: relative;
+}
+.colum a{
+    color: #96BB7C;
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.colum h1{
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #252B42;
+}
+.colum p{
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #252B42;
+}
+.section img{
+    width: 500px
+}
+.frame{
+    width: 666px;
+    height: 476px;
+    position: absolute;
+    right: 20px;
+    top: 100px;
+    z-index: -1;
+}
+.button button{
+    padding: 15px 30px;
+    background-color: #96BB7C;
+    border-radius: 5px;
+    border: none;
+}
+.card{
+background-color: aliceblue;
+box-shadow: 10px 10px 20px #9aa1be;
+    width: 369px;
+}
+.card h1{
+    font-size: 34px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px 20px;
+}
+.card p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 45px 20px;
+}
+.card img{
+    padding-left: 30px;
+    padding-top: 30px;
+}
+.card-row{
+    display: flex;
+    gap: 40px;
+}
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1050px;
+    height: 264px;
+    gap: 130px;
+}
+.text h1{
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    color: #96BB7C;
+}
+.text p{
+    font-size: 16px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #252B42;
+}
+.client{
+    width: 507px;
+    height: 246px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 150px;
+}
+.client h1{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.client p{
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.client img{
+    width: 94px;
+    height: 7px;
+}
+.client a{
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #96BB7C;
+}
+.client-section{
+    width: 1050px;
+    height: 743px;
+    display: flex;
+    padding: 20px;
+    gap: 225px;
+}
+.tech img{
+    width: 379px;
+    height: 440px;
+}
+.tech{
+    position: relative;
+}
+.rectangle{
+    width: 337px;
+    height: 347px;
+    position: absolute;
+    top: 48px;
+    left: -55px;
+    z-index: -1;
+}
+.top{
+    width: 691px;
+    height: 134px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.top h6{
+    color: #96BB7C;
+    font-size: larger;
+}
+.top h2{
+    font-size: 40px;
+}
+.all{
+    background-color: #FFF2F3;
+    padding-top: 100px;
+}
+.product{
+    display: flex;
+    gap: 92px;
+    position: relative;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.product-img{
+    width: 348px;
+    height: 300px;
+    
+}
+.tag{
+    width: 51px;
+    height: 24px;
+    position: absolute;
+    top: 16px;
+    left: 15px;
+}
+.product div{
+    position: relative;
+}
+.product div nav{
+    position: absolute;
+    top: 243px;
+    left: 110px;
+}
+.information{
+    width: 348px;
+    height: 322px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 10px;
+    background-color: aliceblue;
+}
+.rating{
+    display: flex;
+    gap: 165px;
+    align-items: center;
+    padding-top: 10px;
+}
+.rating a{
+    color: #96BB7C;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+.star{
+    width: 50px;
+    height: 26px;
+    display: flex;
+    background-color: rgb(1, 1, 59);
+    color: aliceblue;
+    border-radius: 20px;
+    padding: 5px;
+    gap: 5px;
+}
+.star img{
+    width: 15px;
+    height: 14.5px;
+}
+.star h6{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 200;
+}
+.card-text h5{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+     padding-top: 10px;
+}
+.card-text p{
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 10px;
+    padding-right: 70px;
+}
+.sale{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.sale img{
+    width: 15px;
+    height: 14.5px;
+}
+.sale h5{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #737373;
+}
+.price{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.price h4{
+    color: #BDBDBD;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+}
+.price h5{
+    color: #FFAB71;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+}
+.btn button{
+    width: 141px;
+    height: 44px;
+    background-color: transparent;
+    border: solid #96BB7C 2px;
+    border-radius: 20px;
+    color: #96BB7C;
+    font-size: 16px;
+    padding: 10px;
+}
+.all-reviews{
+    display: flex;
+    gap: 110px;
+    padding-top: 50px;
+    padding-bottom: 200px;
+}
+.review{
+    padding-top: 100px;
+}
+.client-review{
+    width: 298px;
+    height: 257px;
+    padding: 30px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    border-radius: 50px;
+}
+.stars{
+    width: 18px;
+    height: 18px;
+    display: flex;
+    gap: 10px;
+    padding-left: 40px;
+}
+.client-review p{
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 20px;
+    align-items: center;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+}
+.profile{
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    padding-top: 20px;
+}.profile-name{
+    display: flex;
+    flex-direction: column;
+    padding-left: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.profile-name h6{
+    font-size: 17px;
+    color: #96BB7C;
+}
+.teacher{
+    width: 241px;
+    height: 375px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    border-radius: 25px;
+}
+.teacher-pic{
+    width: 241px;
+    height: 231px;
+    border-radius: 25px 25px 0 0;
+}
+.teacher h5{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 50px;
+}
+.teacher p{
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 80px;    
+}
+.teacher nav{
+    padding-left: 55px;
+}
+.all-teacher{
+    display: flex;
+    gap: 60px;
+    padding-top: 150px;
+    padding-bottom: 200px;
+}
+.text-aling{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 100px;
+}
+.subscribe-box{
+    display: flex;
+    background: #F9F9F9;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.subscribe-box input{
+    border: none;
+    outline: none;
+    background: #F9F9F9;
+    padding: 12px;
+    width: 688px;
+    font-size: 14px;
+}
+
+.subscribe-box button{
+    border: none;
+    background-color: #96BB7C;
+    color: #fff;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+.author{
+text-align: right;
+}
+footer{
+    color: #252B42;
+    font-family: "Geom", sans-serif;
+    padding-top: 300px;
+}
+.footer-row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 160px;
+    padding: 30px 10px;
+}
+.footer-row div{
+    width: 175px;
+}
+.footer-row div h3{
+    margin-bottom: 23px;
+}
+.Copyright{
+    padding: 20px;
+    background-color: #F9F9F9;
+    color: #252B42;
+    font-family: "Geom", sans-serif;
+}
+.Copyright a{
+    color: #252B42;
+}
+.Copyright img{
+    padding-right: 20px;
+}
+
+
